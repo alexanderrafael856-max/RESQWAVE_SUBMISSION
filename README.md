@@ -12,8 +12,7 @@ ResQWave explores alternative technologies that could provide additional informa
 Images of the project
 
 3D Render (Blender)
-![ResQWave - Hero Render](media/render_hero.png)
-
+![ResQWave Blender Screenshot](media/blender_screenshot.png)
 Electronics and Wiring Diagram
 
 ![ResQWave Wiring Diagram](media/wiring-diagram.png)
