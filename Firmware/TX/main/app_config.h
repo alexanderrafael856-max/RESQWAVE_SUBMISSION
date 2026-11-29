@@ -1,8 +1,8 @@
 #pragma once
 
 /* Fill these locally. Keep secrets out of public repositories. */
-#define RW_WIFI_SSID       "YOUR_2_4_GHZ_SSID"
-#define RW_WIFI_PASSWORD   "YOUR_WIFI_PASSWORD"
+#define RW_WIFI_SSID       "WIFI"
+#define RW_WIFI_PASSWORD   "PASSWORD"
 
 #define RW_UDP_PORT        3333
 #define RW_TX_RATE_HZ      50U
