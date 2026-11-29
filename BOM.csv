@@ -16,6 +16,7 @@ W04,Required,Wiring,"WAGO 221-412 lever nuts, 2 conductors (10)",1,13.90,13.90,T
 W05,Required,Wiring,DEVMO 400-point mini breadboards (3),1,17.99,17.99,To buy,Amazon.ca,https://www.amazon.ca/dp/B07WSN634N,2026-11-27,Prime: Nov 27,3.3 V / 5 V / GND bus for the driver logic
 W06,Required,Wiring,Cleefun USB-A to USB-C cables 0.9 m (5),1,12.99,12.99,To buy,Amazon.ca,https://www.amazon.ca/dp/B09XVCQSR5,2026-11-27,Prime: Nov 28,Program and power the ESP32 boards
 D02,Required,Drivetrain,Hardened steel rod 8 mm x 100 mm (5),1,12.59,12.59,To buy,Amazon.ca,https://www.amazon.ca/dp/B01NCOMFLT,2026-11-27,Prime: Nov 28,2 drive shafts cut to 94.25 mm (needs a cut-off wheel: hardened steel)
+D03,Required,Tracks,uxcell 304 stainless steel pins 3 x 40 mm (100),1,24.19,24.19,To buy,Amazon.ca,https://www.amazon.ca/dp/B0F3JM1MT6,2026-11-27,Prime: Nov 27,
 H01,Required,Fasteners,M3 socket head screw kit 440 pcs: M3 x 6/8/10/12/16/18/20/25/30/35/40 (20 each) + nuts,1,23.43,23.43,To buy,Amazon.ca,https://www.amazon.ca/dp/B08SR1ZLFQ,2026-11-27,Prime: Nov 27,"All M3 screws and nuts, see docs/BOM_final.md"
 H02,Required,Fasteners,M5 socket head screw kit 200 pcs: M5 x 30/35/40/45/50 + nuts + washers,1,18.99,18.99,To buy,Amazon.ca,https://www.amazon.ca/dp/B0D7HD77TF,2026-11-27,Prime: Nov 27,"8 x M5x40 road wheels, 2 x M5x35 idlers"
 H05,Required,Fasteners,M3 heat-set inserts M3 x 5 x 4 mm (100),1,8.99,8.99,To buy,Amazon.ca,https://www.amazon.ca/dp/B0HGPNJ724,2026-11-27,Prime: Nov 29,"About 64 used, for 4.0 mm holes"
