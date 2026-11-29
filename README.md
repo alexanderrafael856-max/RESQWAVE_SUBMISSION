@@ -23,6 +23,12 @@ Electronics and Wiring Diagram
 
 ![ResQWave 3D Render](media/render.png)
 
+exploded view 
+![ResQWave Exploded View](media/ResQWave_explosion.png)
+
+Closed
+![ResQWave Full 3D Assembly](media/ResQWave_armado.png)
+
 How It Works
 ResQWave is being developed around three main systems:
 1. Mobile Robotics
