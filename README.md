@@ -40,3 +40,4 @@ Once the mobility system is completed, the rover will be controlled remotely whi
 PCB: 
 No custom PCB, we use ESP32 and arduino uno because we dont have time
 
+STL: I added my stl plates so everyone can print them easy.
