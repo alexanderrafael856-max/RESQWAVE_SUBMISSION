@@ -40,3 +40,10 @@ ResQWave also explores the use of low-frequency sound waves to investigate their
 How to Use:
 ResQWave is currently a development prototype and is not yet ready for operational use.
 Once the mobility system is completed, the rover will be controlled remotely while its sensing systems are progressively integrated and tested.
+
+PCB
+No custom PCB, we use ESP32 dev board because we dont have time
+
+New CAD model
+I had to Redo the CAD because my computer turned off without saving the good way the other one so the file was corrupted and i did it again the on ly thing is the electronics are not modeled in the new CAD yet but i have pictures of them on the other one ( im trying to recover that one)
+
