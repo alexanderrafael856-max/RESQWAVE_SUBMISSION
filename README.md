@@ -11,17 +11,13 @@ ResQWave explores alternative technologies that could provide additional informa
 
 Images of the project
 
-Full 3D Assembly (Blender)
 
-![ResQWave Full 3D Assembly](media/full-assembly.png)
 
 Electronics and Wiring Diagram
 
 ![ResQWave Wiring Diagram](media/wiring-diagram.png)
 
-3D Render (Blender)
 
-![ResQWave 3D Render](media/render.png)
 
 exploded view (CAD)
 ![ResQWave Exploded View](media/ResQWave_explosion.png)
