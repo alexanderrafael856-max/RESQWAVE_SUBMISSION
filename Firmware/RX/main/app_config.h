@@ -1,8 +1,8 @@
 #pragma once
 
 /* Keep these values synchronized with TX. Store real credentials locally. */
-#define RW_WIFI_SSID       "WIFI24GHZSSID"
-#define RW_WIFI_PASSWORD   "WIFIPASSWORD"
+#define RW_WIFI_SSID       "WIFI"
+#define RW_WIFI_PASSWORD   "PASSWORD"
 
 #define RW_UDP_PORT        3333
 #define RW_EXPECTED_TX_ID  0x52515732UL
