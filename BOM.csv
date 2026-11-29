@@ -15,10 +15,7 @@ W03,Required,Wiring,"Dupont jumper wires 10 cm, M-M / M-F / F-F (120)",1,8.99,8.
 W04,Required,Wiring,"WAGO 221-412 lever nuts, 2 conductors (10)",1,13.90,13.90,To buy,Amazon.ca,https://www.amazon.ca/dp/B07W4RQ6R6,2026-11-27,Prime: Nov 28,12 V and GND distribution without soldering
 W05,Required,Wiring,DEVMO 400-point mini breadboards (3),1,17.99,17.99,To buy,Amazon.ca,https://www.amazon.ca/dp/B07WSN634N,2026-11-27,Prime: Nov 27,3.3 V / 5 V / GND bus for the driver logic
 W06,Required,Wiring,Cleefun USB-A to USB-C cables 0.9 m (5),1,12.99,12.99,To buy,Amazon.ca,https://www.amazon.ca/dp/B09XVCQSR5,2026-11-27,Prime: Nov 28,Program and power the ESP32 boards
-D01,Required,Drivetrain,608-2RS bearings 8 x 22 x 7 (20),1,9.99,9.99,To buy,Amazon.ca,https://www.amazon.ca/dp/B0FFTKW8T8,2026-11-27,Prime: Nov 27,4 used (drive shafts)
 D02,Required,Drivetrain,Hardened steel rod 8 mm x 100 mm (5),1,12.59,12.59,To buy,Amazon.ca,https://www.amazon.ca/dp/B01NCOMFLT,2026-11-27,Prime: Nov 28,2 drive shafts cut to 94.25 mm (needs a cut-off wheel: hardened steel)
-D03,Required,Drivetrain,uxcell 685-2RS bearings 5 x 11 x 5 (10),2,13.99,27.98,To buy,Amazon.ca,https://www.amazon.ca/dp/B082PS43TK,2026-11-27,Prime: Nov 27,16 road wheels + 4 idlers = 20
-D04,Required,Tracks,uxcell 304 stainless steel pins 3 x 40 mm (100),1,24.19,24.19,To buy,Amazon.ca,https://www.amazon.ca/dp/B0F3JM1MT6,2026-11-27,Prime: Nov 27,76 track hinges + 4 sprocket centring pins. Only 2 left in stock on Nov 27
 H01,Required,Fasteners,M3 socket head screw kit 440 pcs: M3 x 6/8/10/12/16/18/20/25/30/35/40 (20 each) + nuts,1,23.43,23.43,To buy,Amazon.ca,https://www.amazon.ca/dp/B08SR1ZLFQ,2026-11-27,Prime: Nov 27,"All M3 screws and nuts, see docs/BOM_final.md"
 H02,Required,Fasteners,M5 socket head screw kit 200 pcs: M5 x 30/35/40/45/50 + nuts + washers,1,18.99,18.99,To buy,Amazon.ca,https://www.amazon.ca/dp/B0D7HD77TF,2026-11-27,Prime: Nov 27,"8 x M5x40 road wheels, 2 x M5x35 idlers"
 H03,Required,Fasteners,"MECCANIXITY M3 x 10 set screws, stainless (60)",1,9.49,9.49,To buy,Amazon.ca,https://www.amazon.ca/dp/B0FHJYZ5QD,2026-11-27,Prime: Nov 27,40-tooth gears on the steel shafts
