@@ -11,7 +11,8 @@ ResQWave explores alternative technologies that could provide additional informa
 
 Images of the project
 
-
+3D Render (Blender)
+![ResQWave - Hero Render](media/render_hero.png)
 
 Electronics and Wiring Diagram
 
@@ -39,7 +40,4 @@ Once the mobility system is completed, the rover will be controlled remotely whi
 
 PCB: 
 No custom PCB, we use ESP32 and arduino uno because we dont have time
-
-New CAD model: 
-I had to Redo the CAD because my computer turned off without saving the good way the other one so the file was corrupted and i did it again the on ly thing is the electronics are not modeled in the new CAD yet but i have pictures of them on the other one ( im trying to recover that one)
 
