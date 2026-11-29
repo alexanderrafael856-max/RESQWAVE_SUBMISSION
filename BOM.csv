@@ -39,6 +39,7 @@ O04,Owned,Printing,Bambu Lab A1 + Bambu PETG Basic (about 1.5 kg used of 2 kg),1
 B01,On hold,PCB,"PCB fabrication ResQWave Mobility Controller V1 (5 boards, 2 layers)",1,2.80,2.80,Not ordered,JLCPCB,https://jlcpcb.com/,2026-11-03,,Not in the total: the current build uses dev boards
 B02,On hold,PCB,"Economic PCBA, 2 boards",1,66.20,66.20,Not ordered,JLCPCB,https://jlcpcb.com/help/article/pcb-assembly-price,2026-11-03,,Not in the total
 B03,On hold,PCB,"SMT parts for 2 boards (ESP32-S3-WROOM-1-N4, 2 x DRV8871, regulator, FETs)",1,38.43,38.43,Not ordered,LCSC,https://www.lcsc.com/,2026-11-03,,Not in the total
+MCU01,Required,Microcontroller,Arduino Uno (already owned),1,0.00,0.00,Owned,Already owned,https://docs.arduino.cc/hardware/uno-rev3/,2026-11-29,N/A,"Already owned; no purchase required. Used for rover motor control and communication with the ESP32."
 B04,On hold,PCB,"Through-hole connectors (XT30PW-M, 2 x JST B6B-PH, 2 x JST B2B-XH)",1,2.54,2.54,Not ordered,LCSC,https://www.lcsc.com/,2026-11-03,,Not in the total
 TOTAL,Required,,"Everything needed to drive, see, hear, speak and run Wi-Fi CSI, all new (before tax)",,,760.48,,,,2026-11-27,,
 TOTAL,Optional,,Optional items (before tax),,,79.97,,,,2026-11-27,,
