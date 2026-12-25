@@ -63,10 +63,6 @@ The FreeCAD model is in [`cad`](cad) and the STEP files are in [`step`](step).
 - [`Firmware/Motors`](Firmware/Motors): motor control for the Arduino Uno.
 - [`Firmware/TX`](Firmware/TX) and [`Firmware/RX`](Firmware/RX): Wi-Fi CSI for the ESP32 boards.
 
-## Current state
-
-ResQWave is a prototype. The design is checked in CAD and the motor code compiles, but the rover is not built or tested yet.
-
 ## PCB
 
 No custom PCB, we use ESP32 and Arduino Uno because we don't have time.
